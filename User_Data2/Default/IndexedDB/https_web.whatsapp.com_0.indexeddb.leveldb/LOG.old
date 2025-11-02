@@ -1,0 +1,25 @@
+2025/11/01-16:06:59.798 576c Reusing MANIFEST C:\Users\V2\OneDrive\Desktop\wp text _ autometic\User_Data2\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/01-16:06:59.803 576c Recovering log #243
+2025/11/01-16:06:59.931 576c Reusing old log C:\Users\V2\OneDrive\Desktop\wp text _ autometic\User_Data2\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000243.log 
+2025/11/01-16:07:00.773 1d50 Level-0 table #254: started
+2025/11/01-16:07:00.817 1d50 Level-0 table #254: 849922 bytes OK
+2025/11/01-16:07:00.818 1d50 Delete type=0 #243
+2025/11/01-16:07:00.820 1d50 Manual compaction at level-0 from '\x00%\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00&\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/01-16:07:03.021 56a8 Compacting 1@1 + 7@2 files
+2025/11/01-16:07:03.145 56a8 Generated table #255@1: 50568 keys, 2214993 bytes
+2025/11/01-16:07:03.196 56a8 Generated table #256@1: 5060 keys, 2148425 bytes
+2025/11/01-16:07:03.247 56a8 Generated table #257@1: 2423 keys, 2151073 bytes
+2025/11/01-16:07:03.360 56a8 Generated table #258@1: 22709 keys, 2231052 bytes
+2025/11/01-16:07:03.442 56a8 Generated table #259@1: 16577 keys, 2173308 bytes
+2025/11/01-16:07:03.608 56a8 Generated table #260@1: 96622 keys, 2245995 bytes
+2025/11/01-16:07:03.732 56a8 Generated table #261@1: 78698 keys, 1744679 bytes
+2025/11/01-16:07:03.732 56a8 Compacted 1@1 + 7@2 files => 14909525 bytes
+2025/11/01-16:07:03.733 56a8 compacted to: files[ 0 0 7 0 0 0 0 ]
+2025/11/01-16:07:03.734 56a8 Delete type=2 #245
+2025/11/01-16:07:03.734 56a8 Delete type=2 #246
+2025/11/01-16:07:03.734 56a8 Delete type=2 #247
+2025/11/01-16:07:03.734 56a8 Delete type=2 #248
+2025/11/01-16:07:03.734 56a8 Delete type=2 #249
+2025/11/01-16:07:03.734 56a8 Delete type=2 #250
+2025/11/01-16:07:03.734 56a8 Delete type=2 #251
+2025/11/01-16:07:03.735 56a8 Delete type=2 #254

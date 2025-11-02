@@ -1,0 +1,12 @@
+{
+   "epochs": [ {
+      "calculation_time": "13406464759154679",
+      "config_version": 0,
+      "model_version": "0",
+      "padded_top_topics_start_index": 0,
+      "taxonomy_version": 0,
+      "top_topics_and_observing_domains": [  ]
+   } ],
+   "hex_encoded_hmac_key": "013D909EC3F6534681350138D05BD2859AD0EE9C74A84341CBC0DBDEA9BE8593",
+   "next_scheduled_calculation_time": "13407069559154772"
+}
